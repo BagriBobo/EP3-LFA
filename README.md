@@ -4,12 +4,13 @@ Implementação de uma Máquina de Turing Universal desenvolvida em **Ruby** com
 
 ## 📖 Sobre o Projeto
 
-A Máquina de Turing Universal (MTU) é um tipo especial de Máquina de Turing teórica criada por Alan Turing em 1936. Ela é capaz de simular qualquer outra Máquina de Turing, provando que qualquer problema computável pode ser resolvido por uma única máquina devidamente programada.
+A Máquina de Turing Universal (MTU) é um tipo especial de Máquina de Turing teórica criada por Alan Turing em 1936. Ela é capaz de simular qualquer outra Máquina de Turing.
 
 Este projeto recebe como entrada a codificação de uma Máquina de Turing $C(M)$ e uma cadeia de entrada $w$, no formato $C(M)\#w$. A MTU realiza o *parsing* estrutural das regras e executa a fita passo a passo, decidindo ao final se a cadeia é **ACEITA** ou **REJEITADA** pela máquina simulada.
 
 A definição formal da linguagem reconhecida por esta MTU é:
-$$L = \{C(M)w \in \Sigma^* | w \in L(M)\}$$
+
+`L = { C(M)#w | w \in L(M) }`
 
 ## 🏗️ Arquitetura e Restrições Cumpridas
 
